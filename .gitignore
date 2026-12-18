@@ -1,0 +1,9 @@
+keys.env
+llat.txt
+refresh.txt
+proxy_log*.jsonl
+*.wav
+audio/
+models/
+__pycache__/
+.env
